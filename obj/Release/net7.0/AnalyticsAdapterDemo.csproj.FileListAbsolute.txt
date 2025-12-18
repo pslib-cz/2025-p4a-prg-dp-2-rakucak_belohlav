@@ -1,0 +1,14 @@
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\bin\Release\net7.0\AnalyticsAdapterDemo.exe
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\bin\Release\net7.0\AnalyticsAdapterDemo.deps.json
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\bin\Release\net7.0\AnalyticsAdapterDemo.runtimeconfig.json
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\bin\Release\net7.0\AnalyticsAdapterDemo.dll
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\bin\Release\net7.0\AnalyticsAdapterDemo.pdb
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.AssemblyInfoInputs.cache
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.AssemblyInfo.cs
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.csproj.CoreCompileInputs.cache
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.dll
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\refint\AnalyticsAdapterDemo.dll
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.pdb
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\AnalyticsAdapterDemo.genruntimeconfig.cache
+C:\Users\radek.belohlav.022\Downloads\1\2025-p4a-prg-dp-2-rakucak_belohlav\obj\Release\net7.0\ref\AnalyticsAdapterDemo.dll
